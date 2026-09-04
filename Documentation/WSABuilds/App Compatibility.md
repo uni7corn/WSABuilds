@@ -512,6 +512,7 @@ wsa://com.apple.android.music
 | Death Palette (Matsuro) | 4.3.0 | 11 | ✅ | 
 | Deus Ex GO | 2.1.111374 | 11 | ⚠️ | Terrible in-game experience, includes poor performance and low FPS
 | Destiny Child | 2.8.6 | 11 | ⚠️ | Poor performance during battles
+| Dragon Ball Z: DOKKAN BATTLE | 6.4.0 | 13 | 🆖 | Requires Google Apps to get past the Title Screen (Even if the app was sideloaded) | In-app purchases, Bandai Namco ID, and keyboard support weren't tested (expected to be played with just a touchscreen, mouse works well)
 | Dwarf Balls | 3.5.2 | 11 | 🆖 | Requires GMS for Google Play login.
 | Endless Frontier - Idle RPG | 3.5.3 | 12 | ❌ | OpenGL ES 3.1 is unsupported
 | Epic Seven | 1.0.406 | 11 | ⚠️ | Low FPS, unable to sign in with Google
@@ -615,6 +616,7 @@ wsa://com.apple.android.music
 | The King Of Fighters Allstar | 1.9.3 | 11 | ✅ | Blank screen/app crash on first boot, works on second boot upwards
 | This War of Mine | 1.0 | 11 | ❌ | Infinite loop at start-up screen
 | Traffic Racer | 3.5 | 13, 12, 11 | ✅ || Keyboard supported
+| Trickcal: Chibi Go | 1.0.3 | 13 | ✅ | Some lag at the start with 1% lows, runs better after a while with Subsystem resources set to Continuous and Vulkan driver set to D3D12, possibly better with more memory allocated | Tested with a laptop RTX2050. Did not test with any login and instead used a guest account.
 | Toca Kitchen 2 | 2.2-play | 13 | ⚠️ | You can't access the game settings (or any swipe action) with a keyboard and mouse even with trackpad gestures | Recommended to use a touchscreen but it is also possible to play the game with just only the mouse.
 | True Skate | 1.5.39 | 11 | ✅ | Minor graphical glitches
 | Uma Musume: Pretty Derby (ウマ娘 プリティーダービー; JP) | 1.16.0 | 11 | ⚠️ | Doesn't work with Nvidia GeForce GTX 1660. Works with Microsoft Basic Render Driver with graphical issues. | Some features may require GMS.

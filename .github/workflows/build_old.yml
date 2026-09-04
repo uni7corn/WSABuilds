@@ -29,10 +29,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout ♻️
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Setup Python 🏭
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           check-latest: true
           python-version: '3.x'
@@ -118,7 +118,7 @@ jobs:
           echo ${{ env.DRIVE_FOLDER_PATH_WIN10 }}    
           
       - name: Pass to Windows 💸
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ steps.wsa.outputs.artifact }}-${{ steps.wsa.outputs.built }}
           path: MagiskOnWSAOld/output
@@ -140,16 +140,16 @@ jobs:
     needs: build
     steps:
       - name: Checkout ♻️
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Download built artifact ⌛
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           path: output
           name: ${{ needs.build.outputs.zipname }}-${{ needs.build.outputs.built }}
 
       - name: Remove unused artifact ❌
-        uses: geekyeggo/delete-artifact@v5
+        uses: geekyeggo/delete-artifact@v6
         with:
           name: ${{ needs.build.outputs.zipname }}-${{ needs.build.outputs.built }}
 
@@ -195,7 +195,7 @@ jobs:
 #           RCLONE_CONFIG_PASS: ${{ secrets.RCLONE_CONFIG_PASS }}
 
       - name: Upload Windows 11 x64 build to release 🤌
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: ${{ needs.build.outputs.zipname }}.7z
           fail_on_unmatched_files: true
@@ -241,7 +241,7 @@ jobs:
 #           RCLONE_CONFIG_PASS: ${{ secrets.RCLONE_CONFIG_PASS }}
         
       - name: Upload Windows 10 x64 build to release 🤌
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: ${{ needs.build.outputs.zipname }}_Windows_10.7z
           fail_on_unmatched_files: true

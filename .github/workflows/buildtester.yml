@@ -71,10 +71,10 @@ jobs:
             fi
 
       - name: Checkout ♻️
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Setup Python 👷
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           check-latest: true
           python-version: '3.x'
@@ -127,7 +127,7 @@ jobs:
         shell: bash
   
       - name: Pass to Windows 💸
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: MagiskOnWSA/output
           key: ${{ steps.wsa.outputs.artifact }}-${{ steps.date.outputs.date }}
@@ -144,10 +144,10 @@ jobs:
     needs: build
     steps:
       - name: Checkout ♻️
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Download built artifact ⌛
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: output
           key: ${{ needs.build.outputs.artifact }}-${{ needs.build.outputs.date }}
@@ -211,14 +211,14 @@ jobs:
           ($(Get-FileHash -Path ${{ needs.build.outputs.artifact }}.7z -Algorithm SHA256).Hash.ToLower().ToString() + "  " + "${{ needs.build.outputs.artifact }}.7z") | Out-File -FilePath sha256-checksum.txt -Encoding UTF8
 
       - name: Upload Windows 11 Artifact 📦
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ needs.build.outputs.artifact }}-compressed
           path: output
 
       - name: Upload Windows 10 Artifact 📦
         if: inputs.wintype == 'Windows 10'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
             name: ${{ needs.build.outputs.artifact }}_Windows_10-compressed
             path: output
